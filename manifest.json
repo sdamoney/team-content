@@ -1,9 +1,14 @@
 {
   "format": 1,
-  "seq": 1,
-  "published_at": "2026-12-22T12:52:05Z",
+  "seq": 2,
+  "published_at": "2026-12-22T12:52:35Z",
   "manager_key": "2SFJMYKHjDtCmIgXemP7h3fVqzDkx4vUQrfD6cnFu+I=",
-  "members": {},
+  "members": {
+    "ishani": {
+      "pack": "packs/64f787f769120d9ca86748e1118c070f50e660bcfa8ea93a2b3fd98aa3653b1e.age",
+      "sha256": "64f787f769120d9ca86748e1118c070f50e660bcfa8ea93a2b3fd98aa3653b1e"
+    }
+  },
   "wipe": [],
   "min_app_version": "0.3.3",
   "inbox_key": "age1zftsl4sldpqq4pcatgtmzvhunn6fedmkyx47cqfqrpt2hnc7g4usl5pdch"
