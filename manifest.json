@@ -1,16 +1,20 @@
 {
   "format": 1,
-  "seq": 3,
-  "published_at": "2026-12-22T12:52:52Z",
+  "seq": 4,
+  "published_at": "2026-12-22T12:53:03Z",
   "manager_key": "2SFJMYKHjDtCmIgXemP7h3fVqzDkx4vUQrfD6cnFu+I=",
   "members": {
     "ishani": {
-      "pack": "packs/0725f8f843e68123ee6e503f43902152d6701efedbf13bfc7d8f792828e859cc.age",
-      "sha256": "0725f8f843e68123ee6e503f43902152d6701efedbf13bfc7d8f792828e859cc"
+      "pack": "packs/f84ac5c88a37e56a0824e61767131ca9943d0ec4343e3e46f9b6dbf6e2e48546.age",
+      "sha256": "f84ac5c88a37e56a0824e61767131ca9943d0ec4343e3e46f9b6dbf6e2e48546"
     },
     "ranveer": {
-      "pack": "packs/781d717bf6a09bd6a4268c27de015eb026ed8173493dbcd9d0131c29a6da2e20.age",
-      "sha256": "781d717bf6a09bd6a4268c27de015eb026ed8173493dbcd9d0131c29a6da2e20"
+      "pack": "packs/65378b331ff6eb11827a2060713b6546da8a3ad72f9a6653e5a522c19d179c27.age",
+      "sha256": "65378b331ff6eb11827a2060713b6546da8a3ad72f9a6653e5a522c19d179c27"
+    },
+    "sonali": {
+      "pack": "packs/daedfb3c10c0a2023498e87c6b9b0fb02c66c58ac35f3e186202410982a10144.age",
+      "sha256": "daedfb3c10c0a2023498e87c6b9b0fb02c66c58ac35f3e186202410982a10144"
     }
   },
   "wipe": [],
