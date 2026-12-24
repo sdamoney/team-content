@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "seq": 13,
-  "published_at": "2026-12-24T12:25:07Z",
+  "seq": 14,
+  "published_at": "2026-12-24T12:25:28Z",
   "manager_key": "2SFJMYKHjDtCmIgXemP7h3fVqzDkx4vUQrfD6cnFu+I=",
   "members": {
     "ishani": {
-      "pack": "packs/7ac64e6823fdfdc5a3072a14f7f4d66fe43673092b8e5d71d5e6dba133984eea.age",
-      "sha256": "7ac64e6823fdfdc5a3072a14f7f4d66fe43673092b8e5d71d5e6dba133984eea"
+      "pack": "packs/a7b4a0d0fe3f6e75af0b2851973a8a37f36078ba1833db95d0d23d67e4953f9e.age",
+      "sha256": "a7b4a0d0fe3f6e75af0b2851973a8a37f36078ba1833db95d0d23d67e4953f9e"
     },
     "pragya": {
       "pack": "packs/eb52f53d89690c575fcce144ebba48029d600dd610ebadc9d373270e488be2b7.age",
