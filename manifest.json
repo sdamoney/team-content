@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "seq": 6,
-  "published_at": "2026-12-22T12:56:13Z",
+  "seq": 7,
+  "published_at": "2026-12-24T04:12:45Z",
   "manager_key": "2SFJMYKHjDtCmIgXemP7h3fVqzDkx4vUQrfD6cnFu+I=",
   "members": {
     "ishani": {
@@ -22,6 +22,6 @@
     }
   },
   "wipe": [],
-  "min_app_version": "0.3.3",
+  "min_app_version": "0.3.5",
   "inbox_key": "age1zftsl4sldpqq4pcatgtmzvhunn6fedmkyx47cqfqrpt2hnc7g4usl5pdch"
 }
